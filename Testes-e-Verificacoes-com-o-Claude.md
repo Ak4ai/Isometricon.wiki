@@ -21,6 +21,7 @@ como esse trabalho foi organizado e leva às páginas que guardam os resultados.
 | **Bateria de robustez** | Veste cada roupa do catálogo nos dois corpos, passa por poses e mede *esticado*, *pele furando* e *buraco* sem depender de olho humano. | [[Bateria de Robustez\|Bateria-de-Robustez]] |
 | **Inspeção por imagem** | Aproxima a câmera do que a bateria marcou, com e sem marcação, para separar defeito real de falso alarme. | [[Bateria de Robustez\|Bateria-de-Robustez]] (validação de 06/10/2026) |
 | **Ground truth do Roblox Studio** | Compara a malha do nosso motor com a exportada pelo Roblox (erro mediano, percentil, arestas esticadas). | [[Validação com Roblox Studio\|Validacao-com-Roblox]] |
+| **Mapa do caminho** | Do primeiro encaixe ao modelo atual: problema, teste que mostrou e ajuste. | [[Mapa de Testes e Ajustes\|Mapa-de-Testes-e-Ajustes]] |
 | **Registro de experimentos** | Cada hipótese, o resultado medido e a decisão, **inclusive o que foi descartado**. | [[Histórico de Experimentos\|Historico-de-Experimentos]] |
 | **Pendências** | O que os testes mostraram que ainda não está resolvido. | [[Pendências e Roadmap\|Pendencias]] |
 

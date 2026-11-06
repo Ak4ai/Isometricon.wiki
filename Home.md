@@ -18,6 +18,7 @@ O projeto é dividido em **dois subprojetos complementares** desenvolvidos no me
 | [[Sistema de Roupas\|Sistema-de-Roupas]] | Roupas do Roblox por cages, HSR e camadas. |
 | [[Animação e Esqueleto\|Animacao-e-Esqueleto]] | Rig do jogo, pesos das roupas, descanso e caminhada. |
 | [[Testes e Verificações com o Claude\|Testes-e-Verificacoes-com-o-Claude]] | Como os testes foram feitos com ajuda do Claude e onde estão os resultados. |
+| [[Mapa de Testes e Ajustes|Mapa-de-Testes-e-Ajustes]] | Linha do tempo: o que estava errado, qual teste mostrou e o ajuste, até o modelo atual. |
 | [[Bateria de Robustez\|Bateria-de-Robustez]] | Como medir o catálogo inteiro e os resultados. |
 | [[Validação com Roblox\|Validacao-com-Roblox]] | Comparação com o Roblox Studio (ground truth). |
 | [[Histórico de Experimentos\|Historico-de-Experimentos]] | Hipóteses testadas, resultados e decisões. |

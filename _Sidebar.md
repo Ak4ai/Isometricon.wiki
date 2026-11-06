@@ -23,6 +23,7 @@
 
 **🤖 Testes com o Claude**
 * [[🤖 Testes e Verificações com o Claude|Testes-e-Verificacoes-com-o-Claude]]
+* [[🗺️ Mapa de Testes e Ajustes|Mapa-de-Testes-e-Ajustes]]
 * [[🧪 Bateria de Robustez|Bateria-de-Robustez]]
 * [[📊 Validação com Roblox Studio|Validacao-com-Roblox]]
 * [[🧪 Histórico de Experimentos|Historico-de-Experimentos]]
