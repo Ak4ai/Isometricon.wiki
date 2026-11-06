@@ -2,14 +2,13 @@
 
 ## 📌 Resumo
 
-O código do Isometricon foi escrito pela equipe. Os **testes e as verificações** do sistema de roupas e do personagem
-foram feitos em parceria com o **Claude** (assistente de IA da Anthropic, usado pelo Claude Code): o autor escrevia ou
-mudava o código, e o Claude ajudava a **medir, conferir e registrar** o efeito de cada mudança. Esta página mostra
-como esse trabalho foi organizado e leva às páginas que guardam os resultados.
+O código do Isometricon foi escrito pelo autor do projeto, que também tomou todas as decisões técnicas. O **Claude**
+(assistente de IA da Anthropic, usado pelo Claude Code) entrou **só como apoio na avaliação**: ajudou a rodar as
+medições, ler relatórios e imagens e apontar o que parecia errado depois de cada mudança. Esta página mostra como esse
+trabalho foi organizado e leva às páginas que guardam os resultados.
 
-> **Sobre a autoria.** As decisões técnicas (o que adotar, descartar ou reverter) foram do autor. O Claude foi
-> assistente: propôs casos e medidas, rodou as baterias, leu relatórios e imagens e ajudou a registrar o que deu certo
-> e o que não deu. Ele não é contribuidor do repositório.
+> **Sobre a autoria.** Quem escreveu o código e decidiu o que adotar, descartar ou reverter foi o autor. O Claude
+> avaliou os testes e deu o retorno; a decisão final nunca foi dele. Ele não é contribuidor do repositório.
 
 ---
 
@@ -30,13 +29,13 @@ como esse trabalho foi organizado e leva às páginas que guardam os resultados.
 ## 🔁 O ciclo de trabalho
 
 1. **Hipótese:** uma ideia de correção (por exemplo, "pesos harmônicos sobre a malha da roupa").
-2. **Medida:** o Claude ajudava a escolher a medida certa e a rodar a bateria no catálogo inteiro (204 combinações
-   roupa × corpo), em vez de olhar uma peça só.
+2. **Medida:** a bateria rodava no catálogo inteiro (204 combinações roupa × corpo), em vez de olhar uma peça só; o
+   Claude ajudava a ler os resultados.
 3. **Comparação:** a rodada nova era comparada com a anterior peça por peça (`comparacao.md`). A regra do projeto:
    **uma mudança só entra se nenhuma peça piorar**.
 4. **Conferência por imagem:** o que a medida marcava era visto de perto, para saber se era defeito real ou falso
    alarme.
-5. **Decisão e registro:** adotar, descartar ou reverter, e anotar o porquê no
+5. **Decisão do autor e registro:** adotar, descartar ou reverter, e anotar o porquê no
    [[Histórico de Experimentos|Historico-de-Experimentos]].
 
 ---
@@ -66,7 +65,7 @@ cada rodada; as imagens relevantes estão nas páginas acima.
 
 ## ⚠️ Limites do método
 
-- O Claude não é a referência de correção: a referência é o **Roblox Studio** (ground truth) e as medidas objetivas
+- A avaliação do Claude não é a referência de correção: a referência é o **Roblox Studio** (ground truth) e as medidas objetivas
   da bateria. Leitura de imagem ajuda a triar, não a decidir sozinha.
 - Os limites da bateria (600 / 4000 cm² de esticado, 100 / 400 de pele furando, 100 / 500 de buraco) foram fixados
   olhando as miniaturas do catálogo inteiro; mudam se o critério visual mudar.

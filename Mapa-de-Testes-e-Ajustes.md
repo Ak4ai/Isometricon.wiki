@@ -3,7 +3,7 @@
 ## 📌 Resumo
 
 Esta página segue o caminho do sistema de roupas de **22/09 a 10/10/2026**: o que se viu de errado, **qual teste ou
-medida mostrou**, o que foi ajustado e como ficou. Os testes foram feitos com ajuda do Claude (ver
+medida mostrou**, o que foi ajustado e como ficou. Os testes foram avaliados com ajuda do Claude, e as decisões foram do autor (ver
 [[Testes e Verificações com o Claude|Testes-e-Verificacoes-com-o-Claude]]); cada linha leva ao detalhe em outra página.
 
 Os números da bateria (ok / atenção / falha em 204 combinações roupa × corpo) mostram a evolução:
